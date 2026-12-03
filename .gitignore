@@ -1,0 +1,14 @@
+Hive-arena
+__pycache__/
+*.py[cod]
+test-results/
+/README.md
+
+# Local Go sources; the ladder repository ships the prebuilt Linux agent
+/agent.go
+/main.go
+/go.mod
+/go.sum
+/arena/
+/scripts/
+/.dockerignore
